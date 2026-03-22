@@ -1,0 +1,63 @@
+.carousel-item {
+    max-height: 700px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.carousel-caption {
+    background: radial-gradient(circle farthest-corner at bottom center, rgba(25, 25, 25, 0.6), transparent);
+    border-radius: 12px;
+    padding: var(--space-xl);
+}
+
+.carousel-title {
+    font-weight: 800;
+    font-size: var(--text-lg);
+}
+
+.carousel-fact {
+    font-weight: 700;
+    font-size: var(--text-md);
+    padding: 0 var(--space-xl);
+
+}
+
+.lead {
+    margin: 0 var(--space-xs) var(--space-md);
+}
+
+
+
+@media screen and (max-width: 600px) {
+    .carousel-title {
+        font-size: var(--text-md);
+    }
+
+    .carousel-fact {
+        font-size: var(--text-sm);
+        padding: 0;
+    }
+
+    .carousel-caption {
+        padding: var(--space-lg);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .lead {
+        font-size: var(--text-md);
+    }
+
+    .carousel-title {
+        font-size: var(--text-sm);
+    }
+
+    .carousel-fact {
+        font-size: var(--text-xs);
+    }
+
+    .carousel-caption {
+        padding: var(--space-xs);
+    }
+}
