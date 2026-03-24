@@ -1,0 +1,41 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5{
+  font-family: "Sora", sans-serif;
+}
+
+p,
+span {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background-color: var(--color5);
+}
+
+.main-btn {
+  background-color: var(--color2);
+  border: 2px solid var(--btn-border);
+}
+
+.main-btn:hover {
+  background-color: var(--btn-hover);
+  color: var(--text-white);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  transition: 0.2s;
+}

@@ -1,0 +1,51 @@
+main>.container {
+  padding: 60px 15px 0;
+}
+
+.navbar {
+  background-color: var(--color1);
+}
+
+.footer {
+  background-color: var(--color3);
+}
+
+footer.footer.bg-body-tertiary {
+  background-color: var(--color3) !important;
+}
+
+@media (min-width: 992px) {
+  .rounded-lg-3 {
+    border-radius: 0.3rem;
+  }
+}
+
+.frontpage-link {
+  color: black;
+  text-decoration: none;
+}
+
+.frontpage-link a:hover {
+  size: 120%;
+}
+
+.btn-primary {
+  background-color: var(--color2);
+  border: 1px solid var(--btn-border);
+}
+
+.btn-search {
+  background-color: var(--color2);
+  color: var(--text-white);
+}
+
+.btn-search:hover {
+  background-color: var(--color4);
+  color: var(--text-white);
+}
+
+@media screen and (max-width: 800px) {
+  .searchbar {
+    width: 40%;
+  }
+}
