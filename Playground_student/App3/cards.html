@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,9 +11,9 @@
     <link rel="stylesheet" href="./assets/css/images.css" />
 
     <link rel="stylesheet" href="./assets/css/cards.css" />
-
 </head>
 <body>
+  
     <div class="GridPage">
         <div class="GridItemMain">
         <div class="ImgAlbum">
@@ -50,6 +51,24 @@
         const spriteTop =  cardTopOffset - cardRow*110 - cardRow*228;
         const spriteLeft = -165 - cardCol*110 - cardCol*162;
     </script>
+  <script>
+    // 1. Dina 5 kortobjekt
+    const playingCards = [
+      { rank: "Ace", suit: "Diamonds", row: 0, col: 0 }, // Exempelvärden för rad/kol
+      { rank: "10", suit: "Spades", row: 3, col: 9 },
+      { rank: "3", suit: "Hearts", row: 2, col: 2 },
+      { rank: "Jack", suit: "Clubs", row: 0, col: 10 },
+      { rank: "King", suit: "Spades", row: 3, col: 12 }
+    ];
+
+    // 2. Din befintliga logik för att räkna ut position i spriten
+    // Här kan du senare använda värdena från objekten ovan istället för fasta siffror
+    const [cardRow, cardCol, cardTopOffset] = [7, 6, -200];
+    const spriteTop = cardTopOffset - cardRow * 110 - cardRow * 228;
+    const spriteLeft = -165 - cardCol * 110 - cardCol * 162;
+
+    console.log("Korten är laddade:", playingCards);
+</script>
 </body>
 </html>
 

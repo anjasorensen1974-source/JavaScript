@@ -37,6 +37,19 @@ console.log(_quotes);
 
 
 /* Exercises
-1. Write a function that takes any number of quotes as parameters (but at least one) using the ...operator.
+LoveCount= 1. Write a function that takes any number of quotes as parameters (but at least one) using the ...operator.
    - the function should return the quotes that contains the word "love"
-  */
+     */
+
+   // Variant 1 - Enkel och tydlig
+    function findLoveQuotes(...quotes) {
+    // Kontrollerar att vi fått minst en citat
+    if (quotes.length === 0) {
+        return [];  // eller throw new Error("Du måste ange minst ett citat")
+    }
+    // Filtrerar fram bara citat som innehåller "love" (oavsett storlek)
+    const loveQuotes = quotes.filter(quote => 
+        quote.toLowerCase().includes("love")
+    );
+    return loveQuotes;
+}
