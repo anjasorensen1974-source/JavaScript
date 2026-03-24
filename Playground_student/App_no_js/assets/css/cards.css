@@ -10,9 +10,9 @@
 
 
     */
-      --cardTopOffset:-135px;
-      --cardRow:0;			   
-      --cardCol:0;
+      --cardTopOffset:-200px;
+      --cardRow:7;			   
+      --cardCol:6;
   }
 
 .ImgItem {
