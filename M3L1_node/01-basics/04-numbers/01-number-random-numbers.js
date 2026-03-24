@@ -15,7 +15,7 @@ function rnd(min, max) {
   return Math.floor(Math.random() * (max - min)) + min;
 }
 
-console.log(rnd(1000, 2000));
+/*console.log(rnd(1000, 2000));
 console.log(rnd(0, 10));
 
 function rndDecimal (_from, _to, _nrDecimals=3) {
@@ -23,6 +23,15 @@ function rndDecimal (_from, _to, _nrDecimals=3) {
 
 console.log(rndDecimal(1000, 2000));
 console.log(rndDecimal(0, 10, 5));
+*/
+const fNames = 'John, Mary, Hans, Thomas, José, Susanne'.split(', ');
+const lNames = 'Smith, Schultz, Perez, Johnsson'.split(', ');
+
+
+for (let i = 0; i<20; i++)
+{
+    console.log (`${fNames[rnd(0, fNames.length)]} ${lNames[rnd(0, lNames.length)]}`)
+}
 
 /* Exercises
 const fNames = 'John, Mary, Hans, Thomas, José, Susanne'.split(', ');
